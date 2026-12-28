@@ -1,0 +1,151 @@
+/* ===== Warna (ubah di sini kalau mau ganti tema) ===== */
+:root {
+  --utama: #0F766E;      /* hijau tosca */
+  --utama-gelap: #115E59;
+  --aksen: #F59E0B;      /* kuning emas */
+  --latar: #F0F7F6;
+  --kartu: #FFFFFF;
+  --teks: #1F2937;
+  --abu: #6B7280;
+}
+
+/* ===== Dasar ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.7;
+  margin: 0;
+  background: var(--latar);
+  color: var(--teks);
+}
+
+main, footer {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===== Header ===== */
+header {
+  text-align: center;
+  background: linear-gradient(135deg, var(--utama), var(--utama-gelap));
+  color: #fff;
+  padding: 40px 20px 28px;
+  border-bottom: 6px solid var(--aksen);
+}
+
+header img {
+  height: 180px;
+  width: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+  margin: 16px 0 4px;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 0 0 18px;
+  color: #FDE68A;
+  font-size: 1.1rem;
+}
+
+/* ===== Menu ===== */
+nav a {
+  display: inline-block;
+  margin: 4px;
+  padding: 6px 14px;
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+
+nav a:hover {
+  background: var(--aksen);
+  border-color: var(--aksen);
+  color: #1F2937;
+}
+
+/* ===== Bagian konten ===== */
+section {
+  margin-top: 36px;
+}
+
+h2 {
+  color: var(--utama);
+  border-bottom: 3px solid var(--aksen);
+  display: inline-block;
+  padding-bottom: 4px;
+  margin-bottom: 16px;
+}
+
+/* Kartu pengalaman dan pendidikan */
+article {
+  background: var(--kartu);
+  border-left: 5px solid var(--utama);
+  border-radius: 6px;
+  padding: 12px 18px;
+  margin-bottom: 14px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+article h3 {
+  margin: 0;
+  color: var(--utama-gelap);
+}
+
+article p {
+  margin: 4px 0;
+}
+
+time {
+  color: var(--abu);
+  font-weight: 600;
+}
+
+/* Daftar prestasi */
+section ul {
+  list-style: none;
+  padding: 0;
+}
+
+section li {
+  background: var(--kartu);
+  border-left: 5px solid var(--aksen);
+  border-radius: 6px;
+  padding: 10px 18px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* Kontak */
+address {
+  font-style: normal;
+  background: var(--kartu);
+  padding: 14px 18px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+a {
+  color: var(--utama);
+}
+
+/* ===== Footer ===== */
+footer {
+  margin-top: 40px;
+  padding-bottom: 24px;
+  text-align: center;
+  color: var(--abu);
+}
+
+/* ===== Layar kecil (HP) ===== */
+@media (max-width: 600px) {
+  header h1 { font-size: 1.6rem; }
+  header img { height: 140px; width: 140px; }
+}
